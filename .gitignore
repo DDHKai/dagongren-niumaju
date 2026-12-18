@@ -2,6 +2,7 @@
 /*
 !/.gitignore
 !/README.md
+!/SKILL.md
 !/LICENSE
 !/VERSION
 !/requirements-resume.txt
@@ -86,6 +87,7 @@
 !/docs/favorite-mvp.md
 !/docs/device-mvp-run.md
 !/docs/device-feedback-template.md
+!/docs/online-resume-review.md
 !/config/
 /config/*
 !/config/financial-sources.json
